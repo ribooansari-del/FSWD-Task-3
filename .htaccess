@@ -1,0 +1,12 @@
+# Security
+Options -Indexes
+ServerSignature Off
+
+# Protect sensitive files
+<FilesMatch "^(config|includes)/.*\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Error pages
+ErrorDocument 404 /Task3/index.php 
